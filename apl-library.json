@@ -3,7 +3,7 @@
  "package": "jigsawstack",
  "version": "1.0.0",
  "title": "مكتبة jigsawstack للغة APL",
- "description": "مكتبة jigsawstack للغة APL. كلمات عربية للغة APL تلف حزمة jigsawstack.",
+ "description": "استخدام خدمات JigsawStack للذكاء الاصطناعي بأسماء عربية: عميل غير متزامن وإعداد طلباته.",
  "entry": "jigsawstack_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
