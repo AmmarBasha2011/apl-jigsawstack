@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة jigsawstack للغة APL
 
 مكتبة jigsawstack للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jigsawstack`.
